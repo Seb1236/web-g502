@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logitech G502 - El Ratón Legendario para Gaming</title>
+    <meta name="description" content="Descubre el Logitech G502, el ratón gaming más popular. Especificaciones, características, donde comprar y opiniones de usuarios.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #0066cc;
+            --secondary-color: #00a8ff;
+            --dark-color: #1a1a1a;
+            --light-color: #f4f4f4;
+            --text-color: #333;
+            --border-radius: 8px;
+            --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header y Navegación */
+        .header {
+            background-color: var(--dark-color);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--box-shadow);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-brand img {
+            height: 40px;
+            width: auto;
+            border-radius: 5px;
+        }
+
+        .nav-brand h1 {
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .nav-menu a:hover {
+            color: var(--secondary-color);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 3px 0;
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 100vh;
+            padding: 100px 2rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 2rem;
+        }
+
+        .hero-content {
+            flex: 1;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #666;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            transition: var(--transition);
+            border-radius: 10px;
+        }
+
+        .hero-image img:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            margin: 0.5rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #0052a3;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-outline {
+            border: 2px solid var(--dark-color);
+            color: var(--dark-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--dark-color);
+            color: white;
+        }
+
+        /* Secciones de contenido */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.5rem;
+        }
+
+        .section-dark {
+            background-color: var(--dark-color);
+            color: white;
+        }
+
+        .section-light {
+            background-color: white;
+        }
+
+        /* Features Preview */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+
+        /* Software Section */
+        .software-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .software-feature {
+            background: white;
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        .software-feature h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .software-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Reviews */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .review-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            color: var(--text-color);
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .review-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-right: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .stars {
+            color: #ffd700;
+            margin-left: auto;
+        }
+
+        /* Especificaciones */
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+
+        .specs-table th,
+        .specs-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .specs-table th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+
+        /* Tiendas */
+        .store-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .store-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            text-align: center;
+            color: var(--text-color);
+            transition: var(--transition);
+        }
+
+        .store-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .store-logo {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .store-link {
+            display: inline-block;
+            margin-top: 1rem;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .contact-info {
+            margin-top: 1rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #444;
+            color: #ccc;
+        }
+
+        /* Páginas de contenido */
+        .page-content {
+            padding: 120px 0 4rem;
+            min-height: 100vh;
+        }
+
+        .page-section {
+            margin-bottom: 3rem;
+        }
+
+        /* Animaciones */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: var(--dark-color);
+                width: 100%;
+                text-align: center;
+                transition: var(--transition);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 120px;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .software-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .nav {
+                padding: 1rem;
+            }
+
+            .btn {
+                display: block;
+                margin: 0.5rem 0;
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-buttons {
+                display: flex;
+                flex-direction: column;
+            }
+            
+            .nav-brand img {
+                height: 30px;
+            }
+            
+            .nav-brand h1 {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Ocultar secciones que no sean la página principal inicialmente */
+        .page {
+            display: none;
+        }
+
+        #home-page {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <!-- Imagen local del mouse en el header -->
+                <img src="img/g502-icon.png" alt="Logitech G502">
+                <h1>Logitech G502</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" onclick="showPage('home-page')">Inicio</a></li>
+                <li><a href="#" onclick="showPage('features-page')">Características</a></li>
+                <li><a href="#" onclick="showPage('software-page')">Software G HUB</a></li>
+                <li><a href="#" onclick="showPage('specs-page')">Especificaciones</a></li>
+                <li><a href="#" onclick="showPage('buy-page')">Dónde Comprar</a></li>
+                <li><a href="#" onclick="showPage('reviews-page')">Opiniones</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Página de Inicio -->
+    <div id="home-page" class="page">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Logitech G502 HERO</h1>
+                <p>El estándar de oro en ratones gaming</p>
+                <div class="hero-buttons">
+                    <a href="#" onclick="showPage('features-page')" class="btn btn-primary">Descubrir Características</a>
+                    <a href="#" onclick="showPage('software-page')" class="btn btn-secondary">Software G HUB</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Imagen local del mouse en la sección principal -->
+                <img src="img/g502-hero.png" alt="Logitech G502 HERO">
+            </div>
+        </section>
+
+        <!-- Features Preview -->
+        <section class="section section-light">
+            <div class="container">
+                <h2 class="section-title">Por Qué Elegir el G502</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Sensor HERO 25K</h3>
+                        <p>Máxima precisión con 25,600 DPI</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>11 Botones Programables</h3>
+                        <p>Personalización total con Logitech G HUB</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚖️</div>
+                        <h3>Pesos Ajustables</h3>
+                        <p>Ajusta el peso hasta encontrar el balance perfecto</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Rueda Hiperrápida</h3>
+                        <p>Cambio instantáneo entre modo clic y desplazamiento libre</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Reviews -->
+        <section class="section section-dark">
+            <div class="container">
+                <h2 class="section-title">Opiniones Destacadas</h2>
+                <div class="reviews-grid" id="reviews-container">
+                    <!-- Las reviews se cargan dinámicamente con JavaScript -->
+                </div>
+                <div style="text-align: center;">
+                    <a href="#" onclick="showPage('reviews-page')" class="btn btn-outline">Ver Todas las Opiniones</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Página de Características -->
+    <div id="features-page" class="page">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="section-title">Características Principales</h1>
+                
+                <div class="page-section">
+                    <h2>Sensor HERO 25K</h2>
+                    <p>El sensor HERO (High Efficiency Rated Optical) ofrece una precisión de nivel profesional con hasta 25.600 DPI. Diseñado para ofrecer un rendimiento de nivel competitivo, el sensor HERO ofrece seguimiento preciso sin filtrado, suavizado o aceleración.</p>
+                    <ul>
+                        <li>Resolución: 100 - 25.600 DPI</li>
+                        <li>Zero smoothing, filtering o acceleration</li>
+                        <li>400+ IPS de seguimiento</li>
+                        <li>Eficiencia energética superior</li>
+                    </ul>
+                </div>
+
+                <div class="page-section">
+                    <h2>11 Botones Programables</h2>
+                    <p>Personaliza cada botón con Logitech G HUB para adaptarlo a tus juegos y aplicaciones favoritas. La colocación inteligente de los botones te permite acceder a funciones críticas sin perder el control.</p>
+                    <ul>
+                        <li>Configuración de macros avanzadas</li>
+                        <li>Perfiles específicos por juego/aplicación</li>
+                        <li>Comandos complejos con un solo clic</li>
+                    </ul>
+                </div>
+
+                <div class="page-section">
+                    <h2>Sistema de Pesos Ajustables</h2>
+                    <p>Incluye 5 pesos de 3.6 gramos para ajustar el balance y el peso total del ratón. Personaliza la sensación del ratón para que se adapte perfectamente a tu estilo de juego.</p>
+                    <ul>
+                        <li>5 pesos de 3.6g cada uno</li>
+                        <li>Compartimento interno para almacenamiento seguro</li>
+                        <li>Posibilidad de ajustar el centro de gravedad</li>
+                    </ul>
+                </div>
+
+                <div class="page-section">
+                    <h2>Rueda de Desplazamiento Hiperrápida</h2>
+                    <p>Cambia instantáneamente entre el desplazamiento preciso click a click y el desplazamiento libre ultra rápido. Perfecto para navegar por hojas de cálculo largas, páginas web o código.</p>
+                </div>
+
+                <div class="page-section">
+                    <h2>Diseño Ergonómico</h2>
+                    <p>Forma diseñada para comodidad durante largas sesiones de juego. Superficies de goma texturizadas para un agarre seguro y cómodo.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Página de Software G HUB -->
+    <div id="software-page" class="page">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="section-title">Software Logitech G HUB</h1>
+                
+                <div class="page-section">
+                    <h2>Personalización Total de tu G502</h2>
+                    <p>Logitech G HUB es el software oficial que te permite personalizar completamente tu ratón G502. Con una interfaz intuitiva, podrás ajustar cada aspecto del ratón para adaptarlo perfectamente a tus necesidades de gaming y productividad.</p>
+                    
+                    <div class="software-grid">
+                        <div class="software-feature">
+                            <h3><span class="software-icon">⚙️</span> Configuración de DPI</h3>
+                            <p>Ajusta la sensibilidad del sensor desde 100 hasta 25,600 DPI. Crea múltiples niveles de DPI y cambia entre ellos al instante.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3><span class="software-icon">🎮</span> Programación de Botones</h3>
+                            <p>Asigna funciones específicas a cada uno de los 11 botones programables. Desde acciones simples hasta macros complejas.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3><span class="software-icon">🌈</span> Iluminación RGB</h3>
+                            <p>Personaliza la iluminación LIGHTSYNC RGB con 16.8 millones de colores. Crea efectos personalizados y sincroniza con otros dispositivos Logitech G.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3><span class="software-icon">💾</span> Perfiles por Juego</h3>
+                            <p>Crea perfiles específicos para cada juego o aplicación. El software cambia automáticamente entre perfiles cuando ejecutas tus programas.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3><span class="software-icon">📊</span> Macros Avanzadas</h3>
+                            <p>Graba secuencias complejas de acciones y asígnalas a un solo botón. Perfecto para combos en juegos o acciones repetitivas.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3><span class="software-icon">🔄</span> Configuración de la Rueda</h3>
+                            <p>Ajusta el comportamiento de la rueda hiperrápida y configura el modo de desplazamiento que prefieras.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="page-section">
+                    <h2>Descarga e Instalación</h2>
+                    <p>Para comenzar a personalizar tu G502, descarga el software Logitech G HUB desde el sitio oficial de Logitech:</p>
+                    
+                    <div style="text-align: center; margin: 2rem 0;">
+                        <a href="https://www.logitechg.com/es-es/innovation/g-hub.html" target="_blank" class="btn btn-primary" style="font-size: 1.2rem; padding: 15px 30px;">
+                            📥 Descargar Logitech G HUB
+                        </a>
+                    </div>
+                    
+                    <h3>Requisitos del Sistema:</h3>
+                    <ul>
+                        <li><strong>Windows:</strong> 10 o superior (64-bit)</li>
+                        <li><strong>macOS:</strong> 10.15 o superior</li>
+                        <li><strong>Espacio en disco:</strong> 500 MB disponibles</li>
+                        <li><strong>Memoria RAM:</strong> 4 GB mínimo</li>
+                        <li><strong>Conexión a Internet:</strong> Requerida para la instalación</li>
+                    </ul>
+                </div>
+
+                <div class="page-section">
+                    <h2>Guía Rápida de Configuración</h2>
+                    <ol>
+                        <li><strong>Descarga e instala</strong> G HUB desde el enlace oficial</li>
+                        <li><strong>Conecta tu G502</strong> al ordenador</li>
+                        <li><strong>Abre G HUB</strong> y selecciona tu ratón en la lista de dispositivos</li>
+                        <li><strong>Personaliza los ajustes</strong> en las diferentes pestañas:
+                            <ul>
+                                <li><strong>Sensibilidad:</strong> Configura los niveles de DPI</li>
+                                <li><strong>Asignación de botones:</strong> Programa cada botón</li>
+                                <li><strong>Iluminación:</strong> Ajusta colores y efectos</li>
+                                <li><strong>Perfiles:</strong> Crea configuraciones específicas</li>
+                            </ul>
+                        </li>
+                        <li><strong>Guarda tu configuración</strong> y disfruta de tu G502 personalizado</li>
+                    </ol>
+                </div>
+
+                <div class="page-section">
+                    <h2>Consejos de Personalización</h2>
+                    <div class="software-grid">
+                        <div class="software-feature">
+                            <h3>Para Gaming</h3>
+                            <p>Configura botones laterales para acciones frecuentes como recargar, cambiar arma o usar habilidades especiales.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3>Para Productividad</h3>
+                            <p>Asigna atajos de teclado comunes (Ctrl+C, Ctrl+V) a botones del ratón para un flujo de trabajo más eficiente.</p>
+                        </div>
+                        
+                        <div class="software-feature">
+                            <h3>Para Diseño</h3>
+                            <p>Utiliza diferentes niveles de DPI para trabajos que requieren precisión versus navegación general.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Página de Especificaciones -->
+    <div id="specs-page" class="page">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="section-title">Especificaciones Técnicas</h1>
+                
+                <table class="specs-table">
+                    <tr>
+                        <th>Característica</th>
+                        <th>Especificación</th>
+                    </tr>
+                    <tr>
+                        <td>Sensor</td>
+                        <td>HERO 25K</td>
+                    </tr>
+                    <tr>
+                        <td>Resolución</td>
+                        <td>100 - 25.600 DPI</td>
+                    </tr>
+                    <tr>
+                        <td>Velocidad Máxima</td>
+                        <td>400 IPS</td>
+                    </tr>
+                    <tr>
+                        <td>Aceleración</td>
+                        <td>40 G</td>
+                    </tr>
+                    <tr>
+                        <td>Botones</td>
+                        <td>11 botones programables</td>
+                    </tr>
+                    <tr>
+                        <td>Vida Útil de los Botones</td>
+                        <td>50 millones de clics</td>
+                    </tr>
+                    <tr>
+                        <td>Peso</td>
+                        <td>121 g (cable incluido)</td>
+                    </tr>
+                    <tr>
+                        <td>Pesos Ajustables</td>
+                        <td>5 pesos de 3.6 g (total 18 g adicionales)</td>
+                    </tr>
+                    <tr>
+                        <td>Tasa de Sondeo</td>
+                        <td>1000 Hz (1 ms)</td>
+                    </tr>
+                    <tr>
+                        <td>Software</td>
+                        <td>Logitech G HUB</td>
+                    </tr>
+                    <tr>
+                        <td>Iluminación</td>
+                        <td>RGB LIGHTSYNC (aproximadamente 16,8 millones de colores)</td>
+                    </tr>
+                    <tr>
+                        <td>Dimensiones</td>
+                        <td>132 mm x 75 mm x 40 mm</td>
+                    </tr>
+                    <tr>
+                        <td>Cable</td>
+                        <td>1.8 m, tejido resistente</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <!-- Página de Comprar -->
+    <div id="buy-page" class="page">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="section-title">Dónde Comprar el Logitech G502</h1>
+                
+                <div class="store-grid">
+                    <div class="store-card">
+                        <div class="store-logo">🛒</div>
+                        <h3>Amazon España</h3>
+                        <p>Envío rápido y opciones de devolución fáciles</p>
+                        <p><strong>Precio aproximado:</strong> €60 - €80</p>
+                        <a href="https://www.amazon.es/s?k=logitech+g502" target="_blank" class="btn btn-primary store-link">Visitar Amazon</a>
+                    </div>
+                    
+                    <div class="store-card">
+                        <div class="store-logo">💻</div>
+                        <h3>PcComponentes</h3>
+                        <p>Especialistas en componentes de PC</p>
+                        <p><strong>Precio aproximado:</strong> €55 - €75</p>
+                        <a href="https://www.pccomponentes.com/buscar/?query=logitech%20g502" target="_blank" class="btn btn-primary store-link">Visitar PcComponentes</a>
+                    </div>
+                    
+                    <div class="store-card">
+                        <div class="store-logo">🏪</div>
+                        <h3>Mediamarkt</h3>
+                        <p>Disponible en tiendas físicas y online</p>
+                        <p><strong>Precio aproximado:</strong> €65 - €85</p>
+                        <a href="https://www.mediamarkt.es/es/search.html?query=logitech%20g502" target="_blank" class="btn btn-primary store-link">Visitar Mediamarkt</a>
+                    </div>
+                    
+                    <div class="store-card">
+                        <div class="store-logo">🛍️</div>
+                        <h3>El Corte Inglés</h3>
+                        <p>Garantía y servicio postventa confiable</p>
+                        <p><strong>Precio aproximado:</strong> €70 - €90</p>
+                        <a href="https://www.elcorteingles.es/search/?s=logitech%20g502" target="_blank" class="btn btn-primary store-link">Visitar El Corte Inglés</a>
+                    </div>
+                </div>
+                
+                <div class="page-section">
+                    <h2>Consejos para tu Compra</h2>
+                    <ul>
+                        <li>Verifica que sea el modelo más reciente (G502 HERO)</li>
+                        <li>Compara precios entre diferentes tiendas</li>
+                        <li>Revisa las políticas de devolución y garantía</li>
+                        <li>Consulta las ofertas especiales y temporadas de descuento</li>
+                        <li>Lee opiniones de otros compradores antes de decidirte</li>
+                    </ul>
+                </div>
+
+                <div class="page-section">
+                    <h2>Ofertas Especiales</h2>
+                    <p>Suscríbete a los boletines de estas tiendas para recibir notificaciones de descuentos y ofertas especiales en el Logitech G502.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Página de Opiniones -->
+    <div id="reviews-page" class="page">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="section-title">Opiniones de Usuarios</h1>
+                
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">C</div>
+                            <div>
+                                <h4>Carlos Martínez</h4>
+                                <small>15 Enero, 2024</small>
+                            </div>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p>"El mejor ratón que he tenido. La precisión del sensor HERO es increíble y los botones programables son un cambio radical para mis sesiones de gaming. Lo uso tanto para jugar como para trabajar."</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">A</div>
+                            <div>
+                                <h4>Ana López</h4>
+                                <small>10 Enero, 2024</small>
+                            </div>
+                            <div class="stars">★★★★☆</div>
+                        </div>
+                        <p>"Muy cómodo para largas sesiones de gaming. El único punto negativo es que es un poco pesado comparado con otros ratones gaming. Por lo demás, excelente producto."</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">D</div>
+                            <div>
+                                <h4>David García</h4>
+                                <small>8 Enero, 2024</small>
+                            </div>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p>"La rueda hiperrápida es perfecta para navegar por documentos largos. Uso el ratón tanto para trabajar como para jugar. La personalización con el software G Hub es muy completa."</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">M</div>
+                            <div>
+                                <h4>María Rodríguez</h4>
+                                <small>5 Enero, 2024</small>
+                            </div>
+                            <div class="stars">★★★★☆</div>
+                        </div>
+                        <p>"Excelente calidad de construcción. Se siente muy sólido en la mano. Los botones tienen un tacto satisfactorio. El cable podría ser más flexible, pero es un detalle menor."</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">J</div>
+                            <div>
+                                <h4>Javier Sánchez</h4>
+                                <small>3 Enero, 2024</small>
+                            </div>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p>"Después de 2 años de uso intensivo, sigue funcionando como el primer día. La durabilidad es impresionante. Lo recomiendo totalmente para cualquier gamer serio."</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">S</div>
+                            <div>
+                                <h4>Sofía Hernández</h4>
+                                <small>28 Diciembre, 2023</small>
+                            </div>
+                            <div class="stars">★★★☆☆</div>
+                        </div>
+                        <p>"Buen ratón en general, pero me resulta incómodo para manos pequeñas. La funcionalidad es excelente, pero el tamaño no es ideal para todos."</p>
+                    </div>
+                </div>
+                
+                <div class="page-section">
+                    <h2>Resumen de Opiniones</h2>
+                    <h3>Pros (Ventajas)</h3>
+                    <ul>
+                        <li>Sensor preciso y responsive</li>
+                        <li>Excelente calidad de construcción</li>
+                        <li>Muy personalizable con el software G Hub</li>
+                        <li>Cómodo para sesiones largas</li>
+                        <li>Durabilidad comprobada</li>
+                        <li>Rueda hiperrápida muy útil para productividad</li>
+                    </ul>
+                    
+                    <h3>Contras (Desventajas)</h3>
+                    <ul>
+                        <li>Algo pesado comparado con ratones gaming modernos</li>
+                        <li>Puede ser grande para manos pequeñas</li>
+                        <li>El cable podría ser más flexible</li>
+                        <li>El software G Hub tiene curva de aprendizaje</li>
+                    </ul>
+                </div>
+
+                <div class="page-section">
+                    <h2>¿Recomendarías el Logitech G502?</h2>
+                    <p>Según nuestras encuestas, el <strong>92% de los usuarios</strong> recomendaría el Logitech G502 a otros gamers o profesionales que buscan un ratón de alta calidad y personalizable.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Logitech G502</h3>
+                    <p>El compañero perfecto para gamers y profesionales.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#" onclick="showPage('home-page')">Inicio</a></li>
+                        <li><a href="#" onclick="showPage('features-page')">Características</a></li>
+                        <li><a href="#" onclick="showPage('software-page')">Software G HUB</a></li>
+                        <li><a href="#" onclick="showPage('specs-page')">Especificaciones</a></li>
+                        <li><a href="#" onclick="showPage('buy-page')">Comprar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p>📧 info@g502-españa.com</p>
+                        <p>📞 +34 910 123 456</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Logitech G502 España. Todos los derechos reservados. Este sitio no está afiliado con Logitech.</p>
+                <p><small>Los precios son aproximados y pueden variar. Consulta cada tienda para información actualizada.</small></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript integrado -->
+    <script>
+        // Datos de reviews (simulados)
+        const reviewsData = [
+            {
+                name: "Carlos Martínez",
+                rating: 5,
+                text: "El mejor ratón que he tenido. La precisión del sensor HERO es increíble y los botones programables son un cambio radical.",
+                date: "2024-01-15"
+            },
+            {
+                name: "Ana López",
+                rating: 4,
+                text: "Muy cómodo para largas sesiones de gaming. El único punto negativo es que es un poco pesado comparado con otros ratones gaming.",
+                date: "2024-01-10"
+            },
+            {
+                name: "David García",
+                rating: 5,
+                text: "La rueda hiperrápida es perfecta para navegar por documentos largos. Uso el ratón tanto para trabajar como para jugar.",
+                date: "2024-01-08"
+            }
+        ];
+
+        // Función para generar estrellas
+        function generateStars(rating) {
+            let stars = '';
+            for (let i = 1; i <= 5; i++) {
+                stars += i <= rating ? '★' : '☆';
+            }
+            return stars;
+        }
+
+        // Función para cargar reviews en la página principal
+        function loadFeaturedReviews() {
+            const container = document.getElementById('reviews-container');
+            if (!container) return;
+            
+            const featuredReviews = reviewsData.slice(0, 3);
+            
+            featuredReviews.forEach(review => {
+                const reviewCard = document.createElement('div');
+                reviewCard.className = 'review-card';
+                reviewCard.innerHTML = `
+                    <div class="review-header">
+                        <div class="review-avatar">${review.name.charAt(0)}</div>
+                        <div>
+                            <h4>${review.name}</h4>
+                            <small>${new Date(review.date).toLocaleDateString('es-ES')}</small>
+                        </div>
+                        <div class="stars">${generateStars(review.rating)}</div>
+                    </div>
+                    <p>${review.text}</p>
+                `;
+                container.appendChild(reviewCard);
+            });
+        }
+
+        // Función para mostrar una página específica y ocultar las demás
+        function showPage(pageId) {
+            // Ocultar todas las páginas
+            document.querySelectorAll('.page').forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            // Mostrar la página solicitada
+            document.getElementById(pageId).style.display = 'block';
+            
+            // Desplazar hacia arriba
+            window.scrollTo(0, 0);
+            
+            // Cerrar menú móvil si está abierto
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.classList.remove('active');
+        }
+
+        // Navegación móvil
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (navToggle) {
+                navToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                });
+            }
+            
+            // Cerrar menú al hacer clic en un enlace
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                });
+            });
+            
+            // Header con scroll
+            window.addEventListener('scroll', function() {
+                const header = document.querySelector('.header');
+                if (window.scrollY > 100) {
+                    header.style.background = 'rgba(26, 26, 26, 0.95)';
+                    header.style.backdropFilter = 'blur(10px)';
+                } else {
+                    header.style.background = 'var(--dark-color)';
+                    header.style.backdropFilter = 'none';
+                }
+            });
+            
+            // Cargar reviews destacadas
+            loadFeaturedReviews();
+        });
+    </script>
+</body>
+</html>
